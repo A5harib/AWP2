@@ -4,7 +4,6 @@ export default function Footer() {
   return (
     <footer id="contact" className="w-full border-t border-blue-100 dark:border-gray-800 bg-gradient-to-r from-blue-50 to-white dark:from-gray-900 dark:to-gray-800 py-10 px-6 transition-all duration-300">
       <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
-        {/* Brand */}
         <div className="text-center md:text-left">
           <h2 className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-blue-400 dark:from-blue-400 dark:to-blue-300 text-transparent bg-clip-text mb-2">
             DarkMuse
@@ -14,7 +13,6 @@ export default function Footer() {
           </p>
         </div>
 
-        {/* Social Icons */}
         <div className="flex items-center gap-5 text-gray-700 dark:text-gray-300">
           <a
             href="https://github.com/a5harib"

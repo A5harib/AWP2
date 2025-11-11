@@ -1,4 +1,3 @@
-// Card.jsx
 import { Star, ShoppingCart } from "lucide-react";
 
 export default function Card({ product }) {

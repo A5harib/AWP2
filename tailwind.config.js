@@ -1,6 +1,5 @@
-// tailwind.config.js
 export default {
-  darkMode: 'class', // <-- enables toggling dark mode via a CSS class
+  darkMode: 'class', 
   content: [
     "./index.html",
     "./src/**/*.{js,ts,jsx,tsx}",
